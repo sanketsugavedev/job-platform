@@ -1,0 +1,257 @@
+
+.create-job-page {
+    min-height: 100vh;
+    padding: 45px 20px;
+    background: #0f1117;
+    color: #f1f1f1;
+}
+
+.create-job-form {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px;
+    background: #151720;
+    border: 1px solid #292d3a;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
+}
+
+/* Header */
+
+.create-job-header {
+    padding-bottom: 30px;
+    border-bottom: 1px solid #292d3a;
+}
+
+.create-job-eyebrow {
+    display: inline-block;
+    color: #938cff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    margin-bottom: 12px;
+}
+
+.create-job-header h1 {
+    color: #f1f1f1;
+    font-size: 29px;
+    letter-spacing: -0.6px;
+    margin: 0 0 10px;
+}
+
+.create-job-header p {
+    color: #9296a5;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Sections */
+
+.create-job-section {
+    padding: 30px 0;
+    border-bottom: 1px solid #292d3a;
+}
+
+.create-job-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 25px;
+}
+
+.create-job-section-number {
+    width: 37px;
+    height: 37px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    background: rgba(108, 99, 255, 0.12);
+    border: 1px solid rgba(108, 99, 255, 0.25);
+    border-radius: 9px;
+    color: #a39cff;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.create-job-section-heading h2 {
+    color: #f1f1f1;
+    font-size: 16px;
+    margin: 0 0 5px;
+}
+
+.create-job-section-heading p {
+    color: #85899a;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Grid */
+
+.create-job-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 21px 22px;
+}
+
+.create-job-field {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.create-job-field.full-width {
+    grid-column: 1 / -1;
+}
+
+/* Labels */
+
+.create-job-field label {
+    color: #dfe0e7;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+/* Inputs */
+
+.create-job-field input,
+.create-job-field textarea,
+.create-job-field select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    background: #0f1117;
+    border: 1px solid #343847;
+    border-radius: 8px;
+    color: #f1f1f1;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.create-job-field input,
+.create-job-field select {
+    min-height: 45px;
+}
+
+.create-job-field textarea {
+    min-height: 105px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.create-job-field input::placeholder,
+.create-job-field textarea::placeholder {
+    color: #686b7a;
+}
+
+.create-job-field input:focus,
+.create-job-field textarea:focus,
+.create-job-field select:focus {
+    border-color: #756cff;
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.12);
+}
+
+.create-job-field select {
+    cursor: pointer;
+}
+
+.create-job-field select option {
+    background: #151720;
+    color: white;
+}
+
+.create-job-field small {
+    color: #85899a;
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+/* Submit */
+
+.create-job-submit-area {
+    padding-top: 28px;
+}
+
+.create-job-btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: #6c63ff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.create-job-btn:hover:not(:disabled) {
+    background: #574ee8;
+    transform: translateY(-2px);
+}
+
+.create-job-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.create-job-btn span {
+    font-size: 18px;
+}
+
+/* Message */
+
+.create-job-message {
+    padding: 12px 14px;
+    margin: 0 0 16px;
+    text-align: center;
+    color: #ff8585;
+    background: #382328;
+    border: 1px solid #60333e;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.create-job-note {
+    margin: 17px 0 0;
+    color: #777c8d;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+    .create-job-page {
+        padding: 25px 14px;
+    }
+
+    .create-job-form {
+        padding: 27px 20px;
+    }
+
+    .create-job-header h1 {
+        font-size: 24px;
+    }
+
+    .create-job-grid {
+        grid-template-columns: 1fr;
+        gap: 19px;
+    }
+
+    .create-job-field.full-width {
+        grid-column: auto;
+    }
+
+    .create-job-section {
+        padding: 25px 0;
+    }
+}

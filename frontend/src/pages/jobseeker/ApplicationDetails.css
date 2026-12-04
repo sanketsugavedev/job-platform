@@ -1,0 +1,395 @@
+
+.application-details-page {
+    min-height: 100vh;
+    padding: 40px 6%;
+    background: #0f1117;
+    color: #f1f1f1;
+}
+
+.application-details-page > * {
+    max-width: 1250px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.application-back-btn {
+    display: block;
+    margin-bottom: 25px;
+    padding: 0;
+    color: #a49cff;
+    background: none;
+    border: none;
+    font-size: 13px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.application-back-btn:hover {
+    color: #c5c0ff;
+}
+
+/* Header */
+
+.application-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 28px;
+    margin-bottom: 25px;
+    background: #151720;
+    border: 1px solid #292d3a;
+    border-radius: 13px;
+}
+
+.application-details-label {
+    color: #8d85ff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.application-details-header h1 {
+    margin: 10px 0 8px;
+    color: #f5f5fa;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: -0.4px;
+}
+
+.application-company-name {
+    margin: 0;
+    color: #999cab;
+    font-size: 14px;
+}
+
+/* Status Badges */
+
+.application-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 650;
+    white-space: nowrap;
+    background: #292d38;
+    color: #c6c9d3;
+}
+
+.application-status.applied {
+    background: #252d45;
+    color: #8eafff;
+}
+
+.application-status.reviewing {
+    background: #3b3020;
+    color: #f2bd69;
+}
+
+.application-status.shortlisted {
+    background: #203c32;
+    color: #72d6a2;
+}
+
+.application-status.interview {
+    background: #35264b;
+    color: #c39aff;
+}
+
+.application-status.rejected {
+    background: #462626;
+    color: #ff8888;
+}
+
+.application-status.hired {
+    background: #1d4430;
+    color: #75e6a1;
+}
+
+.application-status.withdrawn {
+    background: #333;
+    color: #aaa;
+}
+
+/* Main Layout */
+
+.application-details-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    align-items: start;
+    gap: 22px;
+}
+
+.application-details-main {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    min-width: 0;
+}
+
+/* Information Cards */
+
+.application-info-section,
+.application-status-card {
+    padding: 27px;
+    background: #151720;
+    border: 1px solid #292d3a;
+    border-radius: 13px;
+}
+
+.application-info-section h2,
+.application-status-card h2 {
+    margin: 0 0 25px;
+    color: #f1f1f5;
+    font-size: 18px;
+    font-weight: 650;
+}
+
+/* Job and Applicant Details */
+
+.application-job-meta,
+.applicant-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.application-job-meta div,
+.applicant-info-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.application-job-meta span,
+.applicant-info-grid span {
+    color: #858896;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.application-job-meta strong,
+.applicant-info-grid strong {
+    color: #e7e8ed;
+    font-size: 13px;
+    font-weight: 550;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Description and Summary */
+
+.application-job-description,
+.applicant-summary,
+.application-job-skills,
+.applicant-resume {
+    margin-top: 28px;
+    padding-top: 23px;
+    border-top: 1px solid #292d3a;
+}
+
+.application-job-description h3,
+.applicant-summary h3,
+.application-job-skills h3,
+.applicant-resume h3 {
+    margin: 0 0 13px;
+    color: #e9e9f0;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.application-job-description p,
+.applicant-summary p {
+    margin: 0;
+    color: #aeb1be;
+    font-size: 13px;
+    line-height: 1.85;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+/* Skills */
+
+.application-skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.application-skills-list span {
+    padding: 7px 12px;
+    color: #b3acff;
+    background: #292541;
+    border: 1px solid #393354;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+/* Resume */
+
+.applicant-resume a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #a49cff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.applicant-resume a:hover {
+    color: #c5c0ff;
+    text-decoration: underline;
+}
+
+/* Sidebar */
+
+.application-details-sidebar {
+    position: sticky;
+    top: 25px;
+    min-width: 0;
+}
+
+.application-status-card h2 {
+    margin-bottom: 18px;
+}
+
+.application-status-card > p {
+    margin: 18px 0;
+    color: #999cab;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.application-status-card .application-status {
+    margin-bottom: 3px;
+}
+
+/* Withdraw Button */
+
+.withdraw-application-btn {
+    width: 100%;
+    padding: 12px 14px;
+    margin-top: 5px;
+    color: #ff9999;
+    background: #3b2228;
+    border: 1px solid #60343c;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.withdraw-application-btn:hover:not(:disabled) {
+    background: #512a31;
+    border-color: #87434e;
+}
+
+.withdraw-application-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.withdraw-error {
+    color: #ff7777 !important;
+    padding: 10px;
+    background: rgba(239, 68, 68, 0.08);
+    border-radius: 7px;
+}
+
+.withdraw-disabled-message {
+    color: #858896 !important;
+    font-size: 12px !important;
+}
+
+/* Loading and Error */
+
+.application-details-message {
+    padding: 50px 0;
+    color: #a5a8b3;
+    text-align: center;
+    font-size: 14px;
+}
+
+.application-details-error {
+    margin-bottom: 20px;
+    color: #ff7777;
+    font-size: 14px;
+}
+
+.back-applications-btn {
+    padding: 11px 16px;
+    color: #b3acff;
+    background: #25223f;
+    border: 1px solid #393354;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.back-applications-btn:hover {
+    background: #302b50;
+}
+
+/* Responsive */
+
+@media (max-width: 950px) {
+    .application-details-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .application-details-sidebar {
+        position: static;
+    }
+}
+
+@media (max-width: 650px) {
+    .application-details-page {
+        padding: 25px 5%;
+    }
+
+    .application-details-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 21px;
+    }
+
+    .application-details-header h1 {
+        font-size: 23px;
+    }
+
+    .application-info-section,
+    .application-status-card {
+        padding: 20px;
+    }
+
+    .application-job-meta,
+    .applicant-info-grid {
+        grid-template-columns: 1fr;
+        gap: 19px;
+    }
+}
+
+@media (max-width: 400px) {
+    .application-details-page {
+        padding: 20px 14px;
+    }
+
+    .application-details-header h1 {
+        font-size: 21px;
+    }
+
+    .application-info-section,
+    .application-status-card {
+        padding: 17px;
+    }
+}

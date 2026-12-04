@@ -1,0 +1,537 @@
+
+.jobseeker-profile-page {
+    min-height: 100vh;
+    padding: 40px 6%;
+    background: #0f1117;
+    color: #f1f1f1;
+}
+
+.jobseeker-profile-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Profile Header */
+
+.jobseeker-profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 30px;
+    margin-bottom: 24px;
+    background: #151720;
+    border: 1px solid #292d3a;
+    border-radius: 13px;
+}
+
+.jobseeker-profile-heading {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    min-width: 0;
+}
+
+.jobseeker-avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 88px;
+    height: 88px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #292541;
+    border: 2px solid #45406e;
+    border-radius: 50%;
+}
+
+.jobseeker-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.jobseeker-avatar span {
+    color: #aaa4ff;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.profile-heading-info {
+    min-width: 0;
+}
+
+.profile-eyebrow {
+    color: #8d85ff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.jobseeker-profile-heading h1 {
+    margin: 8px 0 6px;
+    color: #f5f5fa;
+    font-size: 26px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.jobseeker-profile-heading p {
+    margin: 0;
+    color: #aaa4ff;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.profile-location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;
+    color: #9295a2;
+    font-size: 11px;
+}
+
+.profile-location span {
+    color: #8d85ff;
+    font-size: 15px;
+}
+
+/* Header Actions */
+
+.jobseeker-profile-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.profile-edit-btn,
+.profile-delete-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    padding: 11px 16px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.profile-edit-btn {
+    color: white;
+    background: #6c63ff;
+    border: 1px solid #6c63ff;
+}
+
+.profile-edit-btn:hover {
+    background: #8179ff;
+}
+
+.profile-edit-btn span {
+    font-size: 15px;
+}
+
+.profile-delete-btn {
+    color: #ff9999;
+    background: #3b2228;
+    border: 1px solid #60343c;
+}
+
+.profile-delete-btn:hover:not(:disabled) {
+    background: #512a31;
+    border-color: #87434e;
+}
+
+.profile-delete-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Profile Sections */
+
+.profile-section {
+    padding: 27px;
+    margin-bottom: 22px;
+    background: #151720;
+    border: 1px solid #292d3a;
+    border-radius: 13px;
+}
+
+.profile-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.profile-section-heading h2 {
+    margin: 0 0 7px;
+    color: #f1f1f5;
+    font-size: 17px;
+    font-weight: 650;
+}
+
+.profile-section-heading p {
+    margin: 0;
+    color: #858995;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.profile-section-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    color: #aaa4ff;
+    background: #292541;
+    border-radius: 9px;
+    font-size: 18px;
+}
+
+/* Information Grid */
+
+.profile-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.profile-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.profile-info-item span {
+    color: #858995;
+    font-size: 11px;
+    font-weight: 550;
+}
+
+.profile-info-item strong {
+    color: #e7e8ed;
+    font-size: 13px;
+    font-weight: 550;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* About Me */
+
+.profile-description {
+    padding-top: 23px;
+    margin-top: 27px;
+    border-top: 1px solid #292d3a;
+}
+
+.profile-description h3,
+.profile-skills-section h3 {
+    margin: 0 0 12px;
+    color: #e9e9f0;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.profile-description p {
+    margin: 0;
+    color: #aeb1be;
+    font-size: 13px;
+    line-height: 1.85;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+/* Skills */
+
+.profile-skills-section {
+    padding-top: 23px;
+    margin-top: 27px;
+    border-top: 1px solid #292d3a;
+}
+
+.profile-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.profile-skills span {
+    padding: 8px 13px;
+    color: #b3acff;
+    background: #292541;
+    border: 1px solid #393354;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.profile-skills p,
+.profile-muted {
+    margin: 0;
+    color: #9295a2;
+    font-size: 12px;
+}
+
+/* Resume */
+
+.profile-resume-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 16px;
+    background: #1b1e29;
+    border: 1px solid #292d3a;
+    border-radius: 9px;
+}
+
+.profile-resume-info {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.profile-resume-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 46px;
+    flex-shrink: 0;
+    color: #ff9999;
+    background: #39252c;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.profile-resume-info strong {
+    color: #e7e8ed;
+    font-size: 12px;
+}
+
+.profile-resume-info p {
+    margin: 5px 0 0;
+    color: #858995;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.resume-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 14px;
+    flex-shrink: 0;
+    color: #aaa4ff;
+    background: #292541;
+    border: 1px solid #393354;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.resume-link:hover {
+    background: #353052;
+}
+
+/* Discoverability */
+
+.discoverability-status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 17px;
+    background: #1b1e29;
+    border: 1px solid #292d3a;
+    border-radius: 9px;
+}
+
+.discoverability-status > div > strong {
+    color: #e7e8ed;
+    font-size: 12px;
+}
+
+.discoverability-status p {
+    margin: 6px 0 0;
+    color: #858995;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.discoverability-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.discoverability-badge.visible {
+    color: #78dfa2;
+    background: #203b2e;
+}
+
+.discoverability-badge.hidden {
+    color: #ff9999;
+    background: #3b2228;
+}
+
+.discoverability-dot {
+    width: 7px;
+    height: 7px;
+    background: currentColor;
+    border-radius: 50%;
+}
+
+/* Loading */
+
+.profile-loading {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background: #0f1117;
+    color: #9699a5;
+}
+
+.profile-spinner {
+    width: 35px;
+    height: 35px;
+    border: 3px solid #292d3a;
+    border-top-color: #8d85ff;
+    border-radius: 50%;
+    animation: profile-spin 0.8s linear infinite;
+}
+
+.profile-loading p {
+    margin: 0;
+    font-size: 13px;
+}
+
+@keyframes profile-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Error */
+
+.profile-error-page {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    padding: 25px;
+    background: #0f1117;
+}
+
+.profile-error {
+    color: #ff9999;
+    font-size: 13px;
+    text-align: center;
+}
+
+.profile-error-page button {
+    padding: 10px 17px;
+    color: white;
+    background: #6c63ff;
+    border: none;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.profile-error-page button:hover {
+    background: #8179ff;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+    .jobseeker-profile-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .jobseeker-profile-actions {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .jobseeker-profile-page {
+        padding: 27px 5%;
+    }
+
+    .jobseeker-profile-header,
+    .profile-section {
+        padding: 20px;
+    }
+
+    .jobseeker-profile-heading {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .jobseeker-avatar {
+        width: 68px;
+        height: 68px;
+    }
+
+    .jobseeker-avatar span {
+        font-size: 27px;
+    }
+
+    .jobseeker-profile-heading h1 {
+        font-size: 22px;
+    }
+
+    .profile-info-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .profile-resume-box {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .discoverability-status {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 400px) {
+    .jobseeker-profile-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .profile-edit-btn,
+    .profile-delete-btn {
+        width: 100%;
+    }
+}

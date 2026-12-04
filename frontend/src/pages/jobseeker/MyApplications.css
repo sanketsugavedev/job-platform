@@ -1,0 +1,278 @@
+
+.my-applications-page {
+    min-height: 100vh;
+    padding: 40px 6%;
+    background: #0f1117;
+    color: #f1f1f1;
+}
+
+/* Header */
+
+.my-applications-header {
+    margin-bottom: 30px;
+}
+
+.my-applications-eyebrow {
+    color: #8d85ff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.my-applications-header h1 {
+    margin: 9px 0;
+    color: #f5f5fa;
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.my-applications-header p {
+    margin: 0;
+    color: #9699a5;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Overview and Filter */
+
+.applications-overview {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 21px 24px;
+    margin-bottom: 32px;
+    background: #151720;
+    border: 1px solid #292d3a;
+    border-radius: 12px;
+}
+
+.applications-overview-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.applications-overview-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    color: #aaa4ff;
+    background: #292541;
+    border-radius: 10px;
+    font-size: 21px;
+}
+
+.applications-overview-info h2 {
+    margin: 0 0 4px;
+    color: #f5f5fa;
+    font-size: 23px;
+}
+
+.applications-overview-info p {
+    margin: 0;
+    color: #9295a2;
+    font-size: 11px;
+}
+
+/* Filter */
+
+.applications-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 200px;
+}
+
+.applications-filter label {
+    color: #a5a8b3;
+    font-size: 11px;
+    font-weight: 550;
+}
+
+.applications-filter select {
+    width: 100%;
+    padding: 11px 13px;
+    color: #f1f1f1;
+    background: #1d202b;
+    border: 1px solid #303440;
+    border-radius: 8px;
+    outline: none;
+    font-size: 12px;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+.applications-filter select:focus {
+    border-color: #8179ff;
+}
+
+.applications-filter select option {
+    color: #f1f1f1;
+    background: #181b24;
+}
+
+/* Section Heading */
+
+.applications-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.applications-section-heading h2 {
+    margin: 0 0 6px;
+    color: #f1f1f5;
+    font-size: 18px;
+    font-weight: 650;
+}
+
+.applications-section-heading p {
+    margin: 0;
+    color: #858995;
+    font-size: 11px;
+}
+
+/* Application List */
+
+.my-applications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Empty State */
+
+.applications-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 20px;
+    text-align: center;
+    background: #151720;
+    border: 1px solid #292d3a;
+    border-radius: 12px;
+}
+
+.applications-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    margin-bottom: 18px;
+    color: #aaa4ff;
+    background: #292541;
+    border-radius: 14px;
+    font-size: 25px;
+}
+
+.applications-empty h3 {
+    margin: 0 0 9px;
+    color: #f1f1f5;
+    font-size: 16px;
+}
+
+.applications-empty p {
+    max-width: 420px;
+    margin: 0;
+    color: #9295a2;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.applications-explore-btn {
+    margin-top: 20px;
+    padding: 10px 17px;
+    color: white;
+    background: #6c63ff;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.applications-explore-btn:hover {
+    background: #8179ff;
+}
+
+/* Loading */
+
+.applications-loading {
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.applications-spinner {
+    width: 34px;
+    height: 34px;
+    border: 3px solid #292d3a;
+    border-top-color: #8d85ff;
+    border-radius: 50%;
+    animation: applications-spin 0.8s linear infinite;
+}
+
+.applications-loading p {
+    margin: 0;
+    color: #9699a5;
+    font-size: 13px;
+}
+
+@keyframes applications-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Error */
+
+.applications-error {
+    padding: 14px 16px;
+    color: #ff9999;
+    background: #351f25;
+    border: 1px solid #63343c;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .my-applications-page {
+        padding: 28px 5%;
+    }
+
+    .applications-overview {
+        align-items: stretch;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .applications-filter {
+        min-width: 0;
+    }
+}
+
+@media (max-width: 450px) {
+    .my-applications-page {
+        padding: 23px 14px;
+    }
+
+    .my-applications-header h1 {
+        font-size: 25px;
+    }
+
+    .applications-overview {
+        padding: 17px;
+    }
+}

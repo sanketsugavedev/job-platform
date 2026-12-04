@@ -1,0 +1,180 @@
+
+.application-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    width: 100%;
+    padding: 22px 24px;
+    background: #171a24;
+    border: 1px solid #292d3a;
+    border-radius: 14px;
+    text-decoration: none;
+    color: #f1f2f7;
+    transition: background 0.2s ease, border-color 0.2s ease,
+                transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.application-card:hover {
+    background: #1b1f2b;
+    border-color: #6259d9;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+.application-card-main {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+}
+
+.applicant-avatar {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #39345f, #292642);
+    border: 1px solid #49416f;
+    color: #c2baff;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.application-card-info {
+    min-width: 0;
+}
+
+.application-card-info h3 {
+    margin: 0 0 7px;
+    color: #f1f2f7;
+    font-size: 16px;
+    font-weight: 650;
+    letter-spacing: -0.2px;
+    overflow-wrap: anywhere;
+}
+
+.application-job-title {
+    margin: 0 0 7px;
+    color: #b4b7c5;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.application-date {
+    margin: 0;
+    color: #858a9b;
+    font-size: 12px;
+}
+
+.application-card-right {
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.application-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 650;
+    letter-spacing: 0.2px;
+    white-space: nowrap;
+    background: #292d38;
+    color: #c6c9d3;
+}
+
+.status-applied {
+    background: rgba(75, 135, 220, 0.12);
+    border-color: rgba(75, 135, 220, 0.2);
+    color: #91bcff;
+}
+
+.status-reviewing {
+    background: rgba(220, 166, 74, 0.12);
+    border-color: rgba(220, 166, 74, 0.2);
+    color: #edc47d;
+}
+
+.status-shortlisted {
+    background: rgba(66, 184, 125, 0.12);
+    border-color: rgba(66, 184, 125, 0.2);
+    color: #83dbae;
+}
+
+.status-interview {
+    background: rgba(157, 112, 226, 0.13);
+    border-color: rgba(157, 112, 226, 0.22);
+    color: #c6a5ff;
+}
+
+.status-rejected {
+    background: rgba(225, 91, 91, 0.12);
+    border-color: rgba(225, 91, 91, 0.2);
+    color: #ff9999;
+}
+
+.status-hired {
+    background: rgba(48, 190, 115, 0.13);
+    border-color: rgba(48, 190, 115, 0.22);
+    color: #83e4aa;
+}
+
+.status-withdrawn {
+    background: rgba(150, 153, 165, 0.1);
+    border-color: rgba(150, 153, 165, 0.18);
+    color: #b6b9c4;
+}
+
+.application-card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #a59aff;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.2s ease, gap 0.2s ease;
+}
+
+.application-card:hover .application-card-link {
+    color: #c0b8ff;
+    gap: 11px;
+}
+
+@media (max-width: 600px) {
+    .application-card {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 17px;
+        padding: 18px;
+    }
+
+    .application-card-right {
+        align-items: flex-start;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+        padding-top: 14px;
+        border-top: 1px solid #292d3a;
+    }
+}
+
+@media (max-width: 380px) {
+    .application-card-main {
+        align-items: flex-start;
+    }
+
+    .application-card-right {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
